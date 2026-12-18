@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct3D 场景工坊"
+  short_description: "通过 Blender 与 C# 和 HLSL 生成、验收可漫游的 Direct3D 11 场景"
+  default_prompt: "使用 $direct3d-world 按我的描述制作可漫游的 Windows 场景，验证画面、碰撞和性能，交付可编辑工程与 EXE。"

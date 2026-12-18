@@ -1,0 +1,10 @@
+/sdk.local
+.tools/
+.world/
+__pycache__/
+*.py[cod]
+bin/
+obj/
+.vs/
+*.user
+*.blend[0-9]*

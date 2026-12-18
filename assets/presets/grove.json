@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "title": "Juniper Crossing",
+  "seed": 832,
+  "detail": "final",
+  "art": {
+    "intent": "林间驿站。沿着穿过古石拱的林路，走近一间青瓦小屋。",
+    "checks": ["拱门和林间小屋在小径上可辨认", "近看墙角与树根贴地", "入夜窗灯清晰"]
+  },
+  "references": [],
+  "site": {
+    "base": 1.2,
+    "relief": 0.65,
+    "rows": [[-18,-8,8],[-12,-16,17],[-4,-19,21],[6,-18,18],[16,-14,16],[22,-8,10]],
+    "pads": [[2,-5,4],[-1,3,2.4]],
+    "paths": [{"width":2.4,"points":[[2,21],[0,14],[-2,8],[-1,3],[0.8,-0.5],[2,-3]]}],
+    "fences": [[[-4.3,11],[-4,8.1],[-3.6,6.1],[-3.1,4.2]]]
+  },
+  "modules": [
+    {"id":"hill","kind":"landscape","grass":"#819646","rock":"#8c806e","path":"#c89e6d","waterLevel":-3,"reefs":[],"ridges":[[0,-75,31,15],[-69,5,22,14],[71,2,24,22],[0,83,42,20]]},
+    {"id":"shelter","kind":"architecture","items":[{"type":"cottage","at":[2,-5],"yaw":-0.18,"roof":"#326267","paint":"#a94924"},{"type":"arch","at":[-1,3],"yaw":-0.1}]},
+    {"id":"wood","kind":"vegetation","trees":[[-5,-6,9],[-6,1,6],[-6,8,8],[5,7,8.5],[8,1,7],[9,-8,10],[7,16,10],[-7,16,8],[-3,-11,10],[3,-12,8]],"spires":[[-3,-4,7],[6,0,6],[-4,4,4.6],[8,9,7],[10,5,6],[-9,-6,9]],"bushes":120,"leaves":"#427455"}
+  ],
+  "environment": {"sea":false,"waterLevel":-3,"sky":"#78bcdc","sun":[-12,21,9],"fog":0.021,"wind":0.6,"birds":3,"grass":11000,"flowers":1250,"bloomColors":["#ffce57","#f5e6df","#a081e8"],"sound":"wind"},
+  "spawn": {"at":[-1.9,8.2],"look":[-1,3],"route":[[-1,3],[0.8,-0.5],[1.25,-2.15]],"interact":"shelter"},
+  "cameras": [
+    {"id":"crossing","eye":[-2,3.1,11],"target":[0,3.7,-5],"fov":47,"time":"day"},
+    {"id":"yard","eye":[-1.5,2.95,1.8],"target":[0,3.87,-4.5],"fov":74,"time":"dusk"},
+    {"id":"reverse","eye":[7,4,-12],"target":[0,3.55,-5],"fov":55,"time":"day"},
+    {"id":"moonlight","eye":[-4,3.4,2],"target":[1,3.4,-5],"fov":62,"time":"night"}
+  ],
+  "quality": {"width":1280,"height":720,"frames":45,"drawCalls":110,"triangles":320000,"bundleMiB":140,"p95ms":55,"loadMs":16000},
+  "budget": {"maxRuns":10,"seconds":1800,"tokens":500000,"paidUSD":0}
+}

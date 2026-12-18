@@ -1,0 +1,6 @@
+node_modules/
+.world/
+__pycache__/
+dist/
+*.blend1
+*.blend2
